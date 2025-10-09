@@ -68,5 +68,3 @@ I'm a passionate Full Stack Developer from Peru with experience in building web 
 > *"Code is like humor. When you have to explain it, it's bad." - Cory House*
 
 ---
-
-⭐️ *From [joelrosas](https://github.com/joelrosas)*
