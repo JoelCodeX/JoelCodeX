@@ -54,12 +54,19 @@ Otros conocimientos: SQL Server, Unity y C++.
 
 ## Proyectos destacados
 
-| Proyecto | Descripción | Estado |
-| --- | --- | --- |
-| **SONIQ** | Plataforma de gestión de notificaciones, eventos y dispositivos. FastAPI, PostgreSQL, Supabase y Firebase. | En desarrollo |
-| **FarmaERP** | Sistema de gestión para farmacias: inventario por lotes, ventas, compras, caja y sucursales. Angular, Java y PostgreSQL. | En desarrollo |
-| **Ridi Go** | Plataforma de movilidad para pasajeros y conductores. PostgreSQL, Supabase y PostGIS. | Proyecto en desarrollo |
-| **AutoSync** | Concepto de plataforma automotriz interactiva con futura integración OBD-II. | Conceptualización |
+| SONIQ | FarmaERP |
+| :--- | :--- |
+| ![SONIQ](https://img.shields.io/badge/SONIQ-Notificaciones-8B5CF6?style=for-the-badge) | ![FarmaERP](https://img.shields.io/badge/FarmaERP-Gesti%C3%B3n_farmac%C3%A9utica-16A34A?style=for-the-badge) |
+| Plataforma de notificaciones, eventos y dispositivos. | Inventario por lotes, ventas, compras, caja y sucursales. |
+| FastAPI · PostgreSQL · Supabase · Firebase | Angular · Java · PostgreSQL |
+| 🟢 En desarrollo | 🟢 En desarrollo |
+
+| Ridi Go | AutoSync |
+| :--- | :--- |
+| ![Ridi Go](https://img.shields.io/badge/Ridi_Go-Movilidad-0284C7?style=for-the-badge) | ![AutoSync](https://img.shields.io/badge/AutoSync-Automotive_Tech-F59E0B?style=for-the-badge&logoColor=black) |
+| Plataforma de movilidad para pasajeros y conductores. | Visualización interactiva de vehículos y futura integración OBD-II. |
+| PostgreSQL · Supabase · PostGIS | Web · Mobile · Automotive Tech |
+| En desarrollo | En conceptualización |
 
 [Explorar mis repositorios](https://github.com/JoelCodeX?tab=repositories)
 
@@ -75,6 +82,16 @@ Otros conocimientos: SQL Server, Unity y C++.
 ## Actividad de desarrollo
 
 ![Estadísticas de GitHub de JoelCodeX](https://metrics.lecoq.io/JoelCodeX)
+
+### Calendario de contribuciones
+
+![Calendario isométrico de contribuciones](https://metrics.lecoq.io/JoelCodeX?base=0&isocalendar=1&isocalendar.duration=full-year)
+
+### Lenguajes utilizados
+
+![Distribución de lenguajes](https://metrics.lecoq.io/JoelCodeX?base=0&languages=1)
+
+*Las métricas se generan a partir de la actividad disponible en GitHub y pueden estar temporalmente en caché.*
 
 [Ver contribuciones en GitHub](https://github.com/JoelCodeX)
 
