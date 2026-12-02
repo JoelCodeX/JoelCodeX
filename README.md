@@ -54,7 +54,27 @@ Otros conocimientos: SQL Server, Unity y C++.
 
 ## Actividad de desarrollo
 
-[Consultar mi actividad y contribuciones reales en GitHub](https://github.com/JoelCodeX#js-contribution-activity)
+### Estadísticas generales
+
+![Estadísticas reales de GitHub](metrics/overview.svg)
+
+### Lenguajes utilizados
+
+![Distribución de lenguajes de los repositorios](metrics/languages.svg)
+
+### Calendario de contribuciones
+
+![Calendario isométrico del último año](metrics/isocalendar.svg)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JoelCodeX/JoelCodeX/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JoelCodeX/JoelCodeX/output/snake.svg">
+  <img alt="Animación del calendario de contribuciones" src="https://raw.githubusercontent.com/JoelCodeX/JoelCodeX/output/snake.svg">
+</picture>
+
+*Estadísticas generadas automáticamente cada día mediante GitHub Actions. La distribución de lenguajes refleja los repositorios analizados, no el nivel de dominio de cada tecnología.*
+
+[Consultar mi actividad en GitHub](https://github.com/JoelCodeX#js-contribution-activity)
 
 ## Conectemos
 
