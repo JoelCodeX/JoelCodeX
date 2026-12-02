@@ -1,0 +1,41 @@
+name: GitHub Metrics
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 5 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: profile-metrics
+  cancel-in-progress: false
+jobs:
+  metrics:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: lowlighter/metrics@v3.34
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ secrets.GITHUB_TOKEN }}
+          user: JoelCodeX
+          filename: metrics/overview.svg
+          base: header, activity, community, repositories, metadata
+          config_timezone: America/Lima
+      - uses: lowlighter/metrics@v3.34
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ secrets.GITHUB_TOKEN }}
+          user: JoelCodeX
+          filename: metrics/isocalendar.svg
+          base: ''
+          config_timezone: America/Lima
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
+      - uses: lowlighter/metrics@v3.34
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ secrets.GITHUB_TOKEN }}
+          user: JoelCodeX
+          filename: metrics/languages.svg
+          base: ''
+          config_timezone: America/Lima
+          plugin_languages: yes
