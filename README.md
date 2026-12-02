@@ -1,70 +1,91 @@
-# Hi 👋, I'm Joel Rosas  
-**Full Stack Developer | Passionate about creating innovative solutions**
+# JOEL ROSAS
+
+**Desarrollador Full Stack · Egresado de Ingeniería de Sistemas**
+
+![Especialidades](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=9BCF32&width=650&lines=Desarrollo+web+y+m%C3%B3vil;Angular+%C2%B7+Java+%C2%B7+Kotlin;APIs+REST+y+bases+de+datos;Construyendo+productos+digitales)
+
+Transformo ideas en soluciones digitales funcionales, modernas y escalables, combinando ingeniería de software, diseño y tecnología.
+
+[![Portafolio](https://img.shields.io/badge/Portafolio-joelcodex.com-B8F34B?style=flat-square&logo=googlechrome&logoColor=black)](https://joelcodex.com)
+[![Contacto](https://img.shields.io/badge/Contacto-Correo-F6A45E?style=flat-square&logo=gmail&logoColor=black)](mailto:joelr20011@gmail.com)
+
+📍 Trujillo, Perú
 
 ---
 
-### 🚀 About Me
+## Sobre mí
 
-I'm a passionate Full Stack Developer from Peru with experience in building web and mobile applications. I enjoy turning complex problems into simple, beautiful designs and creating seamless user experiences.
+Desarrollo aplicaciones web y móviles, sistemas empresariales y servicios backend. Actualmente trabajo en soluciones ERP y construyo productos digitales propios.
 
-- 🌱 Currently expanding my skills in **cloud technologies and advanced frameworks**
-- 💡 Interested in **AI integration and scalable architectures**
-- 🎯 Focused on **clean code and best practices**
-- 📫 Reach me at: **joelr20011@gmail.com**
+| Especialidad | Enfoque |
+| --- | --- |
+| Desarrollo web | Interfaces responsivas, Angular y microfrontends |
+| Desarrollo móvil | Android nativo y soluciones multiplataforma |
+| Backend | APIs REST, autenticación y lógica de negocio |
+| Datos | Modelado relacional y gestión de bases de datos |
+| UI/UX | Prototipado, diseño visual y experiencia de usuario |
+| IA y automatización | Exploración de integraciones y procesos inteligentes |
 
----
+## Stack tecnológico
 
-### 🛠️ Tech Stack
+**Frontend**
 
-#### **Frontend & Mobile**
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Frontend](https://skillicons.dev/icons?i=angular,ts,js,html,css,tailwind&theme=dark)
 
-#### **Backend & Databases**
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![Microsoft SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
+**Backend**
 
-#### **Cloud & DevOps**
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Backend](https://skillicons.dev/icons?i=java,spring,python,fastapi,cs&theme=dark)
 
-#### **Design & Tools**
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Photoshop](https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=for-the-badge&logo=adobe%20photoshop&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white)
+**Desarrollo móvil**
 
-#### **Game Development**
-![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Mobile](https://skillicons.dev/icons?i=kotlin,androidstudio,flutter&theme=dark)
 
----
+**Datos e infraestructura**
 
-### 📊 GitHub Stats
+![Data](https://skillicons.dev/icons?i=postgres,supabase,firebase,docker,gcp&theme=dark)
 
-![Joel's GitHub Stats](https://github-readme-stats.vercel.app/api?username=joelrosas&show_icons=true&theme=radical)
+**Herramientas y diseño**
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=joelrosas&layout=compact&theme=radical)
+![Tools](https://skillicons.dev/icons?i=git,github,githubactions,figma,ps,blender&theme=dark)
+
+Otros conocimientos: SQL Server, Unity y C++.
 
 ---
 
-### 🌐 Connect With Me
+## Proyectos destacados
 
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/@joelrosasgarci1)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:joelr20011@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)]([#](https://linkedin.com/in/yourprofile))
+| Proyecto | Descripción | Estado |
+| --- | --- | --- |
+| **SONIQ** | Plataforma de gestión de notificaciones, eventos y dispositivos. FastAPI, PostgreSQL, Supabase y Firebase. | En desarrollo |
+| **FarmaERP** | Sistema de gestión para farmacias: inventario por lotes, ventas, compras, caja y sucursales. Angular, Java y PostgreSQL. | En desarrollo |
+| **Ridi Go** | Plataforma de movilidad para pasajeros y conductores. PostgreSQL, Supabase y PostGIS. | Proyecto en desarrollo |
+| **AutoSync** | Concepto de plataforma automotriz interactiva con futura integración OBD-II. | Conceptualización |
+
+[Explorar mis repositorios](https://github.com/JoelCodeX?tab=repositories)
+
+## Actualmente
+
+- Fortaleciendo mi especialización en Angular y Java.
+- Trabajando con sistemas ERP y arquitecturas modulares.
+- Construyendo productos digitales propios.
+- Explorando integraciones de IA, seguridad y despliegue.
 
 ---
 
-### 📈 Recent Activity
+## Actividad de desarrollo
 
-<!--START_SECTION:activity-->
-<!--END_SECTION:activity-->
+![Estadísticas de GitHub de JoelCodeX](https://metrics.lecoq.io/JoelCodeX)
 
----
-
-> *"Code is like humor. When you have to explain it, it's bad." - Cory House*
+[Ver contribuciones en GitHub](https://github.com/JoelCodeX)
 
 ---
+
+## Conectemos
+
+¿Tienes una idea, un proyecto o una oportunidad de colaboración?
+
+[Portafolio](https://joelcodex.com) · [Correo electrónico](mailto:joelr20011@gmail.com) · [GitHub](https://github.com/JoelCodeX)
+
+**Aprender. Diseñar. Construir. Evolucionar.**
+
+*JoelCodeX · 2026*
