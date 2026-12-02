@@ -1,10 +1,12 @@
 # JOEL ROSAS
 
+![Identidad visual JoelCodeX](banner.png)
+
 **Desarrollador Full Stack · Egresado de Ingeniería de Sistemas**
 
 | Sobre mí | |
 | :--- | :---: |
-| Transformo ideas en soluciones digitales funcionales, modernas y escalables, combinando ingeniería de software, diseño y tecnología. · 📍 Trujillo, Perú · [Portafolio](https://joelcodex.com) · [Contacto](mailto:joelr20011@gmail.com) | ![Ilustración de desarrollador](assets/developer.png) |
+| Transformo ideas en soluciones digitales funcionales, modernas y escalables, combinando ingeniería de software, diseño y tecnología. · 📍 Trujillo, Perú · [Portafolio](https://joelcodex.com) · [Contacto](mailto:joelr20011@gmail.com) | ![Ilustración de desarrollador](developer.png) |
 
 ![Especialidades](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=9BCF32&width=650&lines=Desarrollo+web+y+m%C3%B3vil;Angular+%C2%B7+Java+%C2%B7+Kotlin;APIs+REST+y+bases+de+datos;Construyendo+productos+digitales)
 
@@ -47,14 +49,14 @@ Otros conocimientos: SQL Server, Unity y C++.
 
 | SONIQ | FarmaERP |
 | :--- | :--- |
-| ![Ilustración conceptual de SONIQ](assets/soniq.png) | ![Ilustración conceptual de FarmaERP](assets/farmaerp.png) |
+| ![Ilustración conceptual de SONIQ](soniq.png) | ![Ilustración conceptual de FarmaERP](farmaerp.png) |
 | Plataforma de notificaciones, eventos y dispositivos. | Inventario por lotes, ventas, compras, caja y sucursales. |
 | FastAPI · PostgreSQL · Supabase · Firebase | Angular · Java · PostgreSQL |
 | En desarrollo | En desarrollo |
 
 | Ridi Go | AutoSync |
 | :--- | :--- |
-| ![Ilustración conceptual de Ridi Go](assets/ridigo.png) | ![Ilustración conceptual de AutoSync](assets/autosync.png) |
+| ![Ilustración conceptual de Ridi Go](ridigo.png) | ![Ilustración conceptual de AutoSync](autosync.png) |
 | Plataforma de movilidad para pasajeros y conductores. | Visualización interactiva de vehículos y futura integración OBD-II. |
 | PostgreSQL · Supabase · PostGIS | Web · Mobile · Automotive Tech |
 | En desarrollo | En conceptualización |
@@ -63,7 +65,7 @@ Otros conocimientos: SQL Server, Unity y C++.
 
 ## Actualmente
 
-![Ilustración del espacio de desarrollo](assets/workspace.png)
+![Ilustración del espacio de desarrollo](workspace.png)
 
 - Fortaleciendo mi especialización en Angular y Java.
 - Trabajando con sistemas ERP y arquitecturas modulares.
@@ -94,6 +96,6 @@ Otros conocimientos: SQL Server, Unity y C++.
 
 **Aprender. Diseñar. Construir. Evolucionar.**
 
-![Ondas decorativas verdes y naranjas](assets/footer.png)
+![Ondas decorativas verdes y naranjas](footer.png)
 
 *JoelCodeX · 2026*
