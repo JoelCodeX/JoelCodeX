@@ -1,47 +1,29 @@
 # JOEL ROSAS
 
-![Identidad visual JoelCodeX](banner.png)
-
 **Desarrollador Full Stack · Egresado de Ingeniería de Sistemas**
 
-| Sobre mí | |
+| | |
 | :--- | :---: |
-| Transformo ideas en soluciones digitales funcionales, modernas y escalables, combinando ingeniería de software, diseño y tecnología. · 📍 Trujillo, Perú · [Portafolio](https://joelcodex.com) · [Contacto](mailto:joelr20011@gmail.com) | ![Ilustración de desarrollador](developer.png) |
+| Construyo soluciones digitales modernas, escalables y centradas en el usuario.<br><br>📍 Trujillo, Perú<br>🌐 [Portafolio](https://joelcodex.com) · [Contacto](mailto:joelr20011@gmail.com) | ![Ilustración del desarrollador](developer.png) |
 
-![Especialidades](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=9BCF32&width=650&lines=Desarrollo+web+y+m%C3%B3vil;Angular+%C2%B7+Java+%C2%B7+Kotlin;APIs+REST+y+bases+de+datos;Construyendo+productos+digitales)
+![Especialidades](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=9BCF32&width=600&lines=Desarrollo+web+y+m%C3%B3vil;Angular+%C2%B7+Java+%C2%B7+Kotlin;APIs+REST+y+bases+de+datos;Construyendo+productos+digitales)
 
-## ¿Qué hago?
+## Especialidades
 
-| Especialidad | Enfoque |
-| --- | --- |
-| Desarrollo web | Interfaces responsivas, Angular y microfrontends |
-| Desarrollo móvil | Android nativo y soluciones multiplataforma |
-| Backend | APIs REST, autenticación y lógica de negocio |
-| Datos | Modelado relacional y gestión de bases de datos |
-| UI/UX | Prototipado, diseño visual y experiencia de usuario |
-| IA y automatización | Exploración de integraciones y procesos inteligentes |
+![Web](https://img.shields.io/badge/Web-Angular-B8F34B?style=flat-square&logo=angular&logoColor=white)
+![Mobile](https://img.shields.io/badge/Móvil-Android-B8F34B?style=flat-square&logo=android&logoColor=white)
+![Backend](https://img.shields.io/badge/Backend-APIs_REST-B8F34B?style=flat-square)
+![Data](https://img.shields.io/badge/Datos-PostgreSQL-F6A45E?style=flat-square&logo=postgresql)
+![Design](https://img.shields.io/badge/Diseño-UI%2FUX-F6A45E?style=flat-square&logo=figma)
+![AI](https://img.shields.io/badge/IA-Automatización-F6A45E?style=flat-square)
 
 ## Stack tecnológico
 
-**Frontend**
+![Frontend, backend y móvil](https://skillicons.dev/icons?i=angular,ts,js,tailwind,java,spring,python,fastapi,kotlin,flutter,androidstudio,cs&theme=dark&perline=8)
 
-![Frontend](https://skillicons.dev/icons?i=angular,ts,js,html,css,tailwind&theme=dark)
+![Datos, infraestructura y herramientas](https://skillicons.dev/icons?i=postgres,supabase,firebase,docker,gcp,git,github,githubactions,figma,ps,blender&theme=dark&perline=8)
 
-**Backend**
-
-![Backend](https://skillicons.dev/icons?i=java,spring,python,fastapi,cs&theme=dark)
-
-**Desarrollo móvil**
-
-![Mobile](https://skillicons.dev/icons?i=kotlin,androidstudio,flutter&theme=dark)
-
-**Datos e infraestructura**
-
-![Data](https://skillicons.dev/icons?i=postgres,supabase,firebase,docker,gcp&theme=dark)
-
-**Herramientas y diseño**
-
-![Tools](https://skillicons.dev/icons?i=git,github,githubactions,figma,ps,blender&theme=dark)
+Frontend · Backend · Mobile · Datos · DevOps · Diseño
 
 Otros conocimientos: SQL Server, Unity y C++.
 
@@ -65,8 +47,6 @@ Otros conocimientos: SQL Server, Unity y C++.
 
 ## Actualmente
 
-![Ilustración del espacio de desarrollo](workspace.png)
-
 - Fortaleciendo mi especialización en Angular y Java.
 - Trabajando con sistemas ERP y arquitecturas modulares.
 - Construyendo productos digitales propios.
@@ -74,28 +54,15 @@ Otros conocimientos: SQL Server, Unity y C++.
 
 ## Actividad de desarrollo
 
-![Estadísticas de GitHub de JoelCodeX](https://metrics.lecoq.io/JoelCodeX)
-
-### Calendario de contribuciones
-
-![Calendario isométrico de contribuciones](https://metrics.lecoq.io/JoelCodeX?base=0&isocalendar=1&isocalendar.duration=full-year)
-
-### Lenguajes utilizados
-
-![Distribución de lenguajes](https://metrics.lecoq.io/JoelCodeX?base=0&languages=1)
-
-*Las métricas se generan a partir de la actividad disponible en GitHub y pueden estar temporalmente en caché.*
-
-[Ver contribuciones en GitHub](https://github.com/JoelCodeX)
+[Consultar mi actividad y contribuciones reales en GitHub](https://github.com/JoelCodeX#js-contribution-activity)
 
 ## Conectemos
 
-¿Tienes una idea, un proyecto o una oportunidad de colaboración?
+**Construyamos algo que genere valor.**
 
-[Portafolio](https://joelcodex.com) · [Correo electrónico](mailto:joelr20011@gmail.com) · [GitHub](https://github.com/JoelCodeX)
+[![Portafolio](https://img.shields.io/badge/Portafolio-joelcodex.com-B8F34B?style=flat-square)](https://joelcodex.com)
+[![Contacto](https://img.shields.io/badge/Contacto-Correo-F6A45E?style=flat-square)](mailto:joelr20011@gmail.com)
 
-**Aprender. Diseñar. Construir. Evolucionar.**
+*Aprender. Diseñar. Construir. Evolucionar.*
 
-![Ondas decorativas verdes y naranjas](footer.png)
-
-*JoelCodeX · 2026*
+![Ondas decorativas](footer.png)
