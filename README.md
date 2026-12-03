@@ -17,20 +17,35 @@ Construyo soluciones digitales modernas, escalables y centradas en el usuario.
 
 ## Especialidades
 
-| | | |
-| :---: | :---: | :---: |
-| <img src="assets/icons/web.svg" width="60" alt=""> <br> **Desarrollo web** <br> Angular y microfrontends | <img src="assets/icons/mobile.svg" width="60" alt=""> <br> **Desarrollo móvil** <br> Android y multiplataforma | <img src="assets/icons/backend.svg" width="60" alt=""> <br> **Backend y APIs** <br> Servicios y lógica de negocio |
-| <img src="assets/icons/data.svg" width="60" alt=""> <br> **Bases de datos** <br> Modelado y gestión de datos | <img src="assets/icons/design.svg" width="60" alt=""> <br> **Diseño UI/UX** <br> Interfaces y prototipado | <img src="assets/icons/ai.svg" width="60" alt=""> <br> **IA y automatización** <br> Integraciones inteligentes |
+<table width="100%">
+<tr>
+<td width="33%" align="center"><img src="assets/icons/web.svg" width="60" alt=""><br><b>Desarrollo web</b><br>Angular y microfrontends</td>
+<td width="33%" align="center"><img src="assets/icons/mobile.svg" width="60" alt=""><br><b>Desarrollo móvil</b><br>Android y multiplataforma</td>
+<td width="34%" align="center"><img src="assets/icons/backend.svg" width="60" alt=""><br><b>Backend y APIs</b><br>Servicios y lógica de negocio</td>
+</tr>
+<tr>
+<td align="center"><img src="assets/icons/data.svg" width="60" alt=""><br><b>Bases de datos</b><br>Modelado y gestión de datos</td>
+<td align="center"><img src="assets/icons/design.svg" width="60" alt=""><br><b>Diseño UI/UX</b><br>Interfaces y prototipado</td>
+<td align="center"><img src="assets/icons/ai.svg" width="60" alt=""><br><b>IA y automatización</b><br>Integraciones inteligentes</td>
+</tr>
+</table>
 
 ## Stack tecnológico
 
-| Frontend | Backend |
-| :--- | :--- |
-| ![Angular, TypeScript, JavaScript y Tailwind](https://skillicons.dev/icons?i=angular,ts,js,tailwind&theme=dark) | ![Java, Spring, Python, FastAPI y C#](https://skillicons.dev/icons?i=java,spring,python,fastapi,cs&theme=dark) |
-| **Mobile** | **Datos** |
-| ![Kotlin, Android Studio y Flutter](https://skillicons.dev/icons?i=kotlin,androidstudio,flutter&theme=dark) | ![PostgreSQL, Supabase y Firebase](https://skillicons.dev/icons?i=postgres,supabase,firebase&theme=dark) |
-| **DevOps** | **Diseño** |
-| ![Docker, Google Cloud, Git, GitHub y Actions](https://skillicons.dev/icons?i=docker,gcp,git,github,githubactions&theme=dark) | ![Figma, Photoshop y Blender](https://skillicons.dev/icons?i=figma,ps,blender&theme=dark) |
+<table width="100%">
+<tr>
+<td width="50%" valign="top"><b>Frontend</b><br><img src="https://skillicons.dev/icons?i=angular,ts,js,tailwind&amp;theme=dark" alt="Angular, TypeScript, JavaScript y Tailwind"></td>
+<td width="50%" valign="top"><b>Backend</b><br><img src="https://skillicons.dev/icons?i=java,spring,python,fastapi,cs&amp;theme=dark" alt="Java, Spring, Python, FastAPI y C#"></td>
+</tr>
+<tr>
+<td valign="top"><b>Mobile</b><br><img src="https://skillicons.dev/icons?i=kotlin,androidstudio,flutter&amp;theme=dark" alt="Kotlin, Android Studio y Flutter"></td>
+<td valign="top"><b>Datos</b><br><img src="https://skillicons.dev/icons?i=postgres,supabase,firebase&amp;theme=dark" alt="PostgreSQL, Supabase y Firebase"></td>
+</tr>
+<tr>
+<td valign="top"><b>DevOps</b><br><img src="https://skillicons.dev/icons?i=docker,gcp,git,github,githubactions&amp;theme=dark" alt="Docker, Google Cloud, Git, GitHub y Actions"></td>
+<td valign="top"><b>Diseño</b><br><img src="https://skillicons.dev/icons?i=figma,ps,blender&amp;theme=dark" alt="Figma, Photoshop y Blender"></td>
+</tr>
+</table>
 
 Otros conocimientos: SQL Server, Unity y C++.
 
@@ -61,10 +76,12 @@ Otros conocimientos: SQL Server, Unity y C++.
 
 ### Estadísticas y lenguajes
 
-<p align="center">
-  <img src="metrics/overview.svg" width="49%" alt="Estadísticas reales de GitHub">
-  <img src="metrics/languages.svg" width="49%" alt="Distribución de lenguajes de los repositorios">
-</p>
+<table width="100%">
+<tr>
+<td width="50%" valign="top"><img src="metrics/overview.svg" width="100%" alt="Estadísticas reales de GitHub"></td>
+<td width="50%" valign="top"><img src="metrics/languages.svg" width="100%" alt="Distribución de lenguajes de los repositorios"></td>
+</tr>
+</table>
 
 ### Calendario de contribuciones
 
