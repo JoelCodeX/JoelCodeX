@@ -1,6 +1,6 @@
-# JOEL ROSAS
+<img align="right" width="43%" src="developer.png" alt="Ilustración de desarrollador en un estudio digital">
 
-<img align="right" width="46%" src="developer.png" alt="Ilustración de desarrollador en un estudio digital">
+<h1><img src="assets/joel-rosas.svg" width="340" alt="JOEL ROSAS"></h1>
 
 **Desarrollador Full Stack** · Egresado de Ingeniería de Sistemas
 
@@ -19,10 +19,8 @@ Construyo soluciones digitales modernas, escalables y centradas en el usuario.
 
 | | | |
 | :---: | :---: | :---: |
-| **🌐 Desarrollo web** | **📱 Desarrollo móvil** | **⚙️ Backend y APIs** |
-| Angular y microfrontends | Android y multiplataforma | Servicios y lógica de negocio |
-| **🗄️ Bases de datos** | **🎨 Diseño UI/UX** | **✨ IA y automatización** |
-| Modelado y gestión de datos | Interfaces y prototipado | Integraciones inteligentes |
+| <img src="assets/icons/web.svg" width="60" alt=""> <br> **Desarrollo web** <br> Angular y microfrontends | <img src="assets/icons/mobile.svg" width="60" alt=""> <br> **Desarrollo móvil** <br> Android y multiplataforma | <img src="assets/icons/backend.svg" width="60" alt=""> <br> **Backend y APIs** <br> Servicios y lógica de negocio |
+| <img src="assets/icons/data.svg" width="60" alt=""> <br> **Bases de datos** <br> Modelado y gestión de datos | <img src="assets/icons/design.svg" width="60" alt=""> <br> **Diseño UI/UX** <br> Interfaces y prototipado | <img src="assets/icons/ai.svg" width="60" alt=""> <br> **IA y automatización** <br> Integraciones inteligentes |
 
 ## Stack tecnológico
 
@@ -61,17 +59,16 @@ Otros conocimientos: SQL Server, Unity y C++.
 
 ## Actividad de desarrollo
 
-### Estadísticas generales
+### Estadísticas y lenguajes
 
-![Estadísticas reales de GitHub](metrics/overview.svg)
-
-### Lenguajes utilizados
-
-![Distribución de lenguajes de los repositorios](metrics/languages.svg)
+<p align="center">
+  <img src="metrics/overview.svg" width="49%" alt="Estadísticas reales de GitHub">
+  <img src="metrics/languages.svg" width="49%" alt="Distribución de lenguajes de los repositorios">
+</p>
 
 ### Calendario de contribuciones
 
-![Calendario isométrico del último año](metrics/isocalendar.svg)
+<p align="center"><img src="metrics/isocalendar.svg" width="75%" alt="Calendario isométrico del último año"></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JoelCodeX/JoelCodeX/output/snake-dark.svg">
