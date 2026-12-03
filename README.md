@@ -79,13 +79,11 @@ Otros conocimientos: SQL Server, Unity y C++.
 <table width="100%">
 <tr>
 <td width="50%" valign="top"><img src="metrics/overview.svg" width="100%" alt="Estadísticas reales de GitHub"></td>
-<td width="50%" valign="top"><img src="metrics/languages.svg" width="100%" alt="Distribución de lenguajes de los repositorios"></td>
+<td width="50%" valign="top"><img src="metrics/languages.svg" width="100%" alt="Distribución de lenguajes de los repositorios"><br><br><img src="metrics/isocalendar.svg" width="100%" alt="Calendario isométrico del último año"></td>
 </tr>
 </table>
 
-### Calendario de contribuciones
-
-<p align="center"><img src="metrics/isocalendar.svg" width="75%" alt="Calendario isométrico del último año"></p>
+### Animación de contribuciones
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JoelCodeX/JoelCodeX/output/snake-dark.svg">
