@@ -18,8 +18,21 @@ jobs:
           committer_token: ${{ secrets.GITHUB_TOKEN }}
           user: JoelCodeX
           filename: metrics/overview.svg
-          base: header, activity, community, repositories, metadata
+          base: header, activity, repositories, metadata
           config_timezone: America/Lima
+          extras_css: |
+            svg { color: #E6EDF3; }
+            svg:root { background: #161B22; border-radius: 10px; }
+            h1, h2, h3 { color: #B8F34B !important; }
+            h3 { color: #F6A45E !important; }
+            .field svg { fill: #AAB6A1; }
+            footer { color: #A5AFBC !important; }
+            path[fill="#ebedf0"] { fill: #303A2A; }
+            path[fill="#9be9a8"] { fill: #526F2B; }
+            path[fill="#40c463"] { fill: #80AE36; }
+            path[fill="#30a14e"] { fill: #A2D63F; }
+            path[fill="#216e39"] { fill: #B8F34B; }
+            :root { --color-calendar-graph-day-bg: #303A2A; --color-calendar-graph-day-L1-bg: #526F2B; --color-calendar-graph-day-L2-bg: #80AE36; --color-calendar-graph-day-L3-bg: #A2D63F; --color-calendar-graph-day-L4-bg: #B8F34B; }
       - uses: lowlighter/metrics@v3.34
         with:
           token: ${{ secrets.METRICS_TOKEN }}
@@ -28,6 +41,19 @@ jobs:
           filename: metrics/isocalendar.svg
           base: ''
           config_timezone: America/Lima
+          extras_css: |
+            svg { color: #E6EDF3; }
+            svg:root { background: #161B22; border-radius: 10px; }
+            h1, h2, h3 { color: #B8F34B !important; }
+            h3 { color: #F6A45E !important; }
+            .field svg { fill: #AAB6A1; }
+            footer { color: #A5AFBC !important; }
+            path[fill="#ebedf0"] { fill: #303A2A; }
+            path[fill="#9be9a8"] { fill: #526F2B; }
+            path[fill="#40c463"] { fill: #80AE36; }
+            path[fill="#30a14e"] { fill: #A2D63F; }
+            path[fill="#216e39"] { fill: #B8F34B; }
+            :root { --color-calendar-graph-day-bg: #303A2A; --color-calendar-graph-day-L1-bg: #526F2B; --color-calendar-graph-day-L2-bg: #80AE36; --color-calendar-graph-day-L3-bg: #A2D63F; --color-calendar-graph-day-L4-bg: #B8F34B; }
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
       - uses: lowlighter/metrics@v3.34
@@ -38,4 +64,17 @@ jobs:
           filename: metrics/languages.svg
           base: ''
           config_timezone: America/Lima
+          extras_css: |
+            svg { color: #E6EDF3; }
+            svg:root { background: #161B22; border-radius: 10px; }
+            h1, h2, h3 { color: #B8F34B !important; }
+            h3 { color: #F6A45E !important; }
+            .field svg { fill: #AAB6A1; }
+            footer { color: #A5AFBC !important; }
+            path[fill="#ebedf0"] { fill: #303A2A; }
+            path[fill="#9be9a8"] { fill: #526F2B; }
+            path[fill="#40c463"] { fill: #80AE36; }
+            path[fill="#30a14e"] { fill: #A2D63F; }
+            path[fill="#216e39"] { fill: #B8F34B; }
+            :root { --color-calendar-graph-day-bg: #303A2A; --color-calendar-graph-day-L1-bg: #526F2B; --color-calendar-graph-day-L2-bg: #80AE36; --color-calendar-graph-day-L3-bg: #A2D63F; --color-calendar-graph-day-L4-bg: #B8F34B; }
           plugin_languages: yes
